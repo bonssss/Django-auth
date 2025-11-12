@@ -1,70 +1,165 @@
-body{
-    background-color: #f0f0f0;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-
+/* =========================
+   YOUR ORIGINAL CSS
+========================= */
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
 }
-.container{
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: aliceblue;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+  background-color: rgb(32, 133, 102);
+  padding: 10px;
+  color: white;
+  border-radius: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+button {
+  width: 50%;
+  padding: 10px;
+  background-color: rgb(32, 133, 102);
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  outline: none;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: rgb(21, 87, 67);
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+
+.paragraph {
+  text-align: center;
+  margin-top: 15px;
+}
+
+a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   ADDITIONAL MODERN CSS
+========================= */
+
+/* Gradient background for a softer look */
+body {
+  background: linear-gradient(135deg, #c6f6d5, #9ae6b4, #81e6d9);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Smooth fade-in animation for the form container */
+.container {
+  animation: fadeInUp 0.6s ease-in-out;
+}
+
+/* Add subtle input focus effect */
+input[type="text"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: rgb(32, 133, 102);
+  box-shadow: 0 0 8px rgba(32, 133, 102, 0.3);
+  outline: none;
+}
+
+/* Animate the login button slightly on hover */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Subtle shadow hover for the container */
+.container:hover {
+  box-shadow: 0 0 20px rgba(32, 133, 102, 0.2);
+}
+
+/* Center text link color and hover style */
+a {
+  color: rgb(32, 133, 102);
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: rgb(21, 87, 67);
+}
+
+/* Add fadeInUp animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 480px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  button {
     width: 100%;
-    max-width: 400px;
-    margin: 50px auto;
-    padding: 20px;
-    background-color: #fff;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    border-radius: 5px;
-    background-color: aliceblue;
-}
-.header{
-    text-align: center;
-    margin-bottom: 20px;
-    background-color: rgb(32, 133, 102);
-    padding: 10px;
-    color: white;
-    
-}
-.form-group{
-    margin-bottom: 15px;
-    
-    align-items: center;
-    justify-content: center;
-
-}
-.form-group label{
-    /* display: block; */
-    margin-bottom: 5px;
-    font-weight: bold;
-}
-button{
-    width: 50%;
-    padding: 10px;
-    background-color: rgb(32, 133, 102);
-    border: none;
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
-   
-}
-.btn{
-    display: flex;
-    justify-content: center;
-}
-button:hover{
-    background-color: rgb(21, 87, 67);
-    cursor: pointer;
-}
-.error{
-    color: red;
-    font-weight: bold;
-    text-align: center;
-}
-.paragraph{
-    text-align: center;
-    margin-top: 15px;
-}
-a{
-    text-decoration: none;
-}
-a:hover{
-    text-decoration: underline;
+  }
 }
