@@ -23,6 +23,19 @@ A simple **Django authentication system** with login, registration, and logout u
 ```bash
 git clone <https://github.com/bonssss/Django-auth>
 cd auth_project
+```
+2. **Install dependencies**
+   ```bash
+   pip intall django
+   ```
+3. **Run migrations**
+   ```bash
+   python manage.py makemigrations
+   python manage.py migrate
+4. **Start the server**
+   ```bash
+   python manage.py runserver
+   
 
 
 
