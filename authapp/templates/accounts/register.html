@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+<body>
+    <div class="container">
+    <h2 class="header">Register</h2>
+    <form method="post" action="{% url 'register' %}">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div class="btn">
+        <button type="submit">Register</button>
+        </div>
+    </form> 
+    <div class="paragraph">
+    <p>Already have an account? <a href="{% url 'login' %}">Login</a></p>
+    </div>
+    </div>
+    
+</body>
+</html>
